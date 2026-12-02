@@ -24,7 +24,7 @@
 <tr>
 <td width="58%" valign="top">
 
-I build tools at the intersection of code and markets. Currently working on a suite of quant analytics systems: **Cardinal**, a full-stack equity terminal with live DCF valuation and four agentic AI analysts, **Stratum**, a cross-sectional momentum engine for the NSE500, and an **Options Pricing Engine** covering Black-Scholes, binomial trees, and Monte Carlo.
+I build tools at the intersection of code and markets. Currently working on a suite of quant analytics systems: **Cardinal**, a full-stack equity terminal with live DCF valuation and four agentic AI analysts, **Stratum**, a cross-sectional momentum engine for the NSE500, an **Options Pricing Engine** covering Black-Scholes, binomial trees, and Monte Carlo, and **Mercato**, a football transfer valuation engine.
 
 Final-year Software Engineering (Honours) at the University of Sydney, graduating December 2026. My honours thesis, a deterministic degree-planning engine for USYD and UTS with a language model that explains but never decides, is open source. Previously built a production multi-agent system at TCS Garage.
 
@@ -39,7 +39,7 @@ Sydney, AU
 
 Sector     Quant Finance / AI
 Role       SWE (Hons), Final Yr
-Building   CDN / STM / OPE
+Building   CDN / STM / OPE / MCT
 Status     ACTIVE
 ```
 
@@ -80,6 +80,12 @@ Status     ACTIVE
 | `STM` | **[Stratum](https://github.com/KAANSSAR/Stratum)** | Cross-sectional momentum analytics engine for the NSE500. Columnar Parquet storage, YAML-driven signal config, dual-criterion momentum detection. |
 | `OPE` | **[Options Pricing Engine](https://github.com/KAANSSAR/Options-Pricing-Engine)** | Black-Scholes, Binomial Tree (CRR), and Monte Carlo pricing with a live IV solver, a 7-tab Streamlit dashboard, and a 220-test suite. |
 
+**Sports Analytics**
+
+| Ticker | Project | Detail |
+|---|---|---|
+| `MCT` | **[Mercato](https://github.com/KAANSSAR/Mercato)** `IN DEV` | Football transfer valuation engine across Europe's top five leagues. An XGBoost model prices players from position-specific stats weighted by opponent and league strength, adjusted for transfer-fee inflation, and benchmarked against Transfermarkt. Player and team pages, head-to-head comparisons, and a KNN finder for similar playing styles. Python, FastAPI. |
+
 **Research**
 
 | Ticker | Project | Detail |
@@ -103,6 +109,7 @@ Status     ACTIVE
 <a href="https://github.com/KAANSSAR/Cardinal"><img src="https://img.shields.io/badge/REPO-CARDINAL-000000?style=for-the-badge&logo=github&logoColor=5FD068&labelColor=000000&color=0D0D0D"></a>
 <a href="https://github.com/KAANSSAR/Stratum"><img src="https://img.shields.io/badge/REPO-STRATUM-000000?style=for-the-badge&logo=github&logoColor=5FD068&labelColor=000000&color=0D0D0D"></a>
 <a href="https://github.com/KAANSSAR/Options-Pricing-Engine"><img src="https://img.shields.io/badge/REPO-OPTIONS_PRICING-000000?style=for-the-badge&logo=github&logoColor=5FD068&labelColor=000000&color=0D0D0D"></a>
+<a href="https://github.com/KAANSSAR/Mercato"><img src="https://img.shields.io/badge/REPO-MERCATO-000000?style=for-the-badge&logo=github&logoColor=5FD068&labelColor=000000&color=0D0D0D"></a>
 <a href="https://github.com/KAANSSAR/honours-thesis"><img src="https://img.shields.io/badge/REPO-HONOURS_THESIS-000000?style=for-the-badge&logo=github&logoColor=5FD068&labelColor=000000&color=0D0D0D"></a>
 <a href="https://github.com/KAANSSAR/CattleScanner"><img src="https://img.shields.io/badge/REPO-CATTLESCANNER-000000?style=for-the-badge&logo=github&logoColor=5FD068&labelColor=000000&color=0D0D0D"></a>
 <a href="https://github.com/KAANSSAR/Portfolio"><img src="https://img.shields.io/badge/REPO-PORTFOLIO-000000?style=for-the-badge&logo=github&logoColor=5FD068&labelColor=000000&color=0D0D0D"></a>
