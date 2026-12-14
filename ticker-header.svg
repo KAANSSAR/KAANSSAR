@@ -90,25 +90,25 @@
   <rect x="628" y="14" width="340" height="150" rx="4" fill="none" stroke="#5FD068" opacity="0.35"/>
 <text x="642" y="36" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="12" font-weight="700" fill="#7C8797" letter-spacing="1">WATCHLIST</text>
 <text x="642" y="60" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="14" font-weight="700" fill="#F2F5F8">AAPL</text>
-<text x="720" y="60" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$338.65</text>
+<text x="720" y="60" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$332.89</text>
 <polygon points="836,60 831.5,51.5 840.5,51.5" fill="#FF6B6B" opacity="1"/>
-<text x="850" y="60" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-4.77%</text>
-<path d="M 876.0,46.1 L 880.1,49.2 L 884.2,50.0 L 888.3,49.5 L 892.4,52.4 L 896.5,58.5 L 900.6,52.6 L 904.7,48.0 L 908.8,46.7 L 912.9,44.0 L 917.1,48.1 L 921.2,50.7 L 925.3,50.9 L 929.4,54.6 L 933.5,55.5 L 937.6,52.2 L 941.7,48.1 L 945.8,49.7 L 949.9,59.5 L 954.0,62.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="850" y="60" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-6.56%</text>
+<path d="M 876.0,48.0 L 880.1,48.7 L 884.2,48.3 L 888.3,50.5 L 892.4,55.2 L 896.5,50.6 L 900.6,47.1 L 904.7,46.1 L 908.8,44.0 L 912.9,47.2 L 917.1,49.2 L 921.2,49.3 L 925.3,52.2 L 929.4,52.9 L 933.5,50.4 L 937.6,47.2 L 941.7,48.4 L 945.8,56.0 L 949.9,58.0 L 954.0,62.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="642" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="14" font-weight="700" fill="#F2F5F8">NVDA</text>
-<text x="720" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$127.53</text>
+<text x="720" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$125.00</text>
 <polygon points="836,86 831.5,77.5 840.5,77.5" fill="#FF6B6B" opacity="1"/>
-<text x="850" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-26.59%</text>
-<path d="M 876.0,71.0 L 880.1,74.1 L 884.2,74.4 L 888.3,76.4 L 892.4,78.7 L 896.5,88.0 L 900.6,70.0 L 904.7,74.4 L 908.8,77.2 L 912.9,76.6 L 917.1,75.7 L 921.2,73.8 L 925.3,76.1 L 929.4,76.6 L 933.5,82.0 L 937.6,85.6 L 941.7,86.0 L 945.8,84.7 L 949.9,88.0 L 954.0,87.1" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="850" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-23.25%</text>
+<path d="M 876.0,74.0 L 880.1,74.3 L 884.2,76.3 L 888.3,78.6 L 892.4,87.8 L 896.5,70.0 L 900.6,74.3 L 904.7,77.1 L 908.8,76.5 L 912.9,75.6 L 917.1,73.8 L 921.2,76.0 L 925.3,76.5 L 929.4,81.8 L 933.5,85.4 L 937.6,85.8 L 941.7,84.5 L 945.8,87.7 L 949.9,86.9 L 954.0,88.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="642" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="14" font-weight="700" fill="#F2F5F8">TSLA</text>
-<text x="720" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$349.17</text>
+<text x="720" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$362.73</text>
 <polygon points="836,112 831.5,103.5 840.5,103.5" fill="#FF6B6B" opacity="1"/>
-<text x="850" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-10.66%</text>
-<path d="M 876.0,103.9 L 880.1,106.3 L 884.2,106.2 L 888.3,105.4 L 892.4,107.5 L 896.5,114.0 L 900.6,105.0 L 904.7,105.1 L 908.8,106.2 L 912.9,101.6 L 917.1,98.5 L 921.2,96.1 L 925.3,96.0 L 929.4,96.0 L 933.5,99.2 L 937.6,108.9 L 941.7,109.7 L 945.8,113.3 L 949.9,113.5 L 954.0,113.2" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="850" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-7.04%</text>
+<path d="M 876.0,106.3 L 880.1,106.2 L 884.2,105.4 L 888.3,107.5 L 892.4,114.0 L 896.5,105.0 L 900.6,105.1 L 904.7,106.2 L 908.8,101.6 L 912.9,98.5 L 917.1,96.1 L 921.2,96.0 L 925.3,96.0 L 929.4,99.2 L 933.5,108.9 L 937.6,109.7 L 941.7,113.3 L 945.8,113.5 L 949.9,113.2 L 954.0,110.1" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="642" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="14" font-weight="700" fill="#F2F5F8">MSFT</text>
-<text x="720" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$439.91</text>
+<text x="720" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$431.70</text>
 <polygon points="836,138 831.5,129.5 840.5,129.5" fill="#FF6B6B" opacity="1"/>
-<text x="850" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-15.59%</text>
-<path d="M 876.0,122.0 L 880.1,123.3 L 884.2,125.8 L 888.3,125.3 L 892.4,127.5 L 896.5,130.4 L 900.6,128.7 L 904.7,127.9 L 908.8,129.3 L 912.9,128.7 L 917.1,129.9 L 921.2,132.4 L 925.3,132.1 L 929.4,134.2 L 933.5,137.8 L 937.6,136.0 L 941.7,132.1 L 945.8,136.1 L 949.9,139.6 L 954.0,140.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="850" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-17.59%</text>
+<path d="M 876.0,122.0 L 880.1,124.5 L 884.2,124.0 L 888.3,126.1 L 892.4,129.0 L 896.5,127.3 L 900.6,126.6 L 904.7,127.9 L 908.8,127.2 L 912.9,128.4 L 917.1,130.9 L 921.2,130.6 L 925.3,132.6 L 929.4,136.2 L 933.5,134.4 L 937.6,130.6 L 941.7,134.5 L 945.8,137.9 L 949.9,138.3 L 954.0,140.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 
   <text x="42" y="92" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="46" font-weight="700" fill="#5FD068" filter="url(#softGlow)" opacity="0.5">KANISHKA SARKAR</text>
   <text x="42" y="92" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="46" font-weight="700" fill="#F2F5F8">
