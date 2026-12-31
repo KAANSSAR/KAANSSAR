@@ -93,22 +93,22 @@
 <text x="720" y="60" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$339.98</text>
 <polygon points="836,60 831.5,51.5 840.5,51.5" fill="#FF6B6B" opacity="1"/>
 <text x="850" y="60" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-5.18%</text>
-<path d="M 876.0,45.9 L 880.1,46.0 L 884.2,48.7 L 888.3,49.4 L 892.4,47.0 L 896.5,44.0 L 900.6,45.2 L 904.7,52.3 L 908.8,54.1 L 912.9,58.0 L 917.1,61.3 L 921.2,62.0 L 925.3,60.6 L 929.4,54.7 L 933.5,51.9 L 937.6,52.2 L 941.7,51.6 L 945.8,49.5 L 949.9,50.7 L 954.0,51.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876.0,46.0 L 880.1,48.7 L 884.2,49.4 L 888.3,47.0 L 892.4,44.0 L 896.5,45.2 L 900.6,52.3 L 904.7,54.1 L 908.8,58.0 L 912.9,61.3 L 917.1,62.0 L 921.2,60.6 L 925.3,54.7 L 929.4,51.9 L 933.5,52.2 L 937.6,51.6 L 941.7,49.5 L 945.8,50.7 L 949.9,51.0 L 954.0,53.2" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="642" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="14" font-weight="700" fill="#F2F5F8">NVDA</text>
 <text x="720" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$136.67</text>
 <polygon points="836,86 831.5,77.5 840.5,77.5" fill="#FF6B6B" opacity="1"/>
 <text x="850" y="86" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-9.18%</text>
-<path d="M 876.0,70.0 L 880.1,72.4 L 884.2,72.9 L 888.3,78.6 L 892.4,82.4 L 896.5,82.9 L 900.6,81.5 L 904.7,84.9 L 908.8,84.0 L 912.9,85.9 L 917.1,88.0 L 921.2,86.0 L 925.3,79.1 L 929.4,77.4 L 933.5,77.3 L 937.6,80.4 L 941.7,77.6 L 945.8,77.1 L 949.9,77.1 L 954.0,78.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876.0,70.0 L 880.1,70.6 L 884.2,77.2 L 888.3,81.5 L 892.4,82.1 L 896.5,80.5 L 900.6,84.5 L 904.7,83.4 L 908.8,85.6 L 912.9,88.0 L 917.1,85.8 L 921.2,77.7 L 925.3,75.8 L 929.4,75.7 L 933.5,79.3 L 937.6,76.0 L 941.7,75.5 L 945.8,75.5 L 949.9,76.4 L 954.0,78.3" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="642" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="14" font-weight="700" fill="#F2F5F8">TSLA</text>
 <text x="720" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$387.54</text>
 <polygon points="836,112 831.5,103.5 840.5,103.5" fill="#FF6B6B" opacity="1"/>
 <text x="850" y="112" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-3.11%</text>
-<path d="M 876.0,96.1 L 880.1,96.0 L 884.2,96.0 L 888.3,99.3 L 892.4,109.3 L 896.5,110.1 L 900.6,113.7 L 904.7,114.0 L 908.8,113.7 L 912.9,110.6 L 917.1,109.7 L 921.2,110.3 L 925.3,107.4 L 929.4,103.4 L 933.5,103.8 L 937.6,103.6 L 941.7,103.2 L 945.8,103.3 L 949.9,105.1 L 954.0,105.5" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876.0,96.0 L 880.1,96.0 L 884.2,99.3 L 888.3,109.3 L 892.4,110.1 L 896.5,113.7 L 900.6,114.0 L 904.7,113.7 L 908.8,110.6 L 912.9,109.7 L 917.1,110.3 L 921.2,107.4 L 925.3,103.4 L 929.4,103.8 L 933.5,103.6 L 937.6,103.2 L 941.7,103.3 L 945.8,105.1 L 949.9,105.5 L 954.0,104.7" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="642" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="14" font-weight="700" fill="#F2F5F8">MSFT</text>
 <text x="720" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" fill="#7C8797">$462.17</text>
 <polygon points="836,138 831.5,129.5 840.5,129.5" fill="#FF6B6B" opacity="1"/>
 <text x="850" y="138" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="13" font-weight="700" fill="#FF6B6B">-6.23%</text>
-<path d="M 876.0,122.5 L 880.1,122.1 L 884.2,125.2 L 888.3,130.9 L 892.4,128.0 L 896.5,122.0 L 900.6,128.3 L 904.7,133.6 L 908.8,134.2 L 912.9,138.1 L 917.1,140.0 L 921.2,140.0 L 925.3,134.4 L 929.4,130.2 L 933.5,128.0 L 937.6,127.9 L 941.7,127.5 L 945.8,125.4 L 949.9,126.3 L 954.0,127.0" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876.0,122.1 L 880.1,125.2 L 884.2,130.9 L 888.3,128.0 L 892.4,122.0 L 896.5,128.3 L 900.6,133.6 L 904.7,134.2 L 908.8,138.1 L 912.9,140.0 L 917.1,140.0 L 921.2,134.4 L 925.3,130.2 L 929.4,128.0 L 933.5,127.9 L 937.6,127.5 L 941.7,125.4 L 945.8,126.3 L 949.9,127.0 L 954.0,126.8" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 
   <text x="42" y="92" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="46" font-weight="700" fill="#5FD068" filter="url(#softGlow)" opacity="0.5">KANISHKA SARKAR</text>
   <text x="42" y="92" font-family="'SF Mono',Consolas,Monaco,monospace" font-size="46" font-weight="700" fill="#F2F5F8">
